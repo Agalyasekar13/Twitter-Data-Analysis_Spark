@@ -1,0 +1,101 @@
+Tweet_ID,Username,Tweet_Text,Hashtags,Likes,Retweets,Sentiment
+1,User85,"Had a decent experience, nothing special. #neutral",#excited,119,68,Positive
+2,User71,Not sure how I feel about this. #confused,#confused,454,97,Positive
+3,User94,I really like the new update! #awesome,#fail,342,56,Neutral
+4,User38,"Had a decent experience, nothing special. #neutral",#fail,13,14,Positive
+5,User65,"Average experience, could be better. #meh",#awesome,352,154,Positive
+6,User91,Worst customer support ever. #angry,#fail,295,178,Neutral
+7,User9,"Average experience, could be better. #meh",#confused,472,176,Negative
+8,User98,I really like the new update! #awesome,#awesome,167,114,Negative
+9,User36,Excellent quality and fast delivery! #satisfied,#satisfied,298,110,Positive
+10,User25,Not sure how I feel about this. #confused,#loveit,125,44,Positive
+11,User39,I love this product! #happy,#happy,433,128,Positive
+12,User10,Not sure how I feel about this. #confused,#confused,279,158,Positive
+13,User24,Worst customer support ever. #angry,#fail,338,101,Negative
+14,User75,Amazing event today! #excited,#confused,56,106,Positive
+15,User94,Worst customer support ever. #angry,#fail,453,166,Neutral
+16,User49,Totally disappointed with the service. #fail,#satisfied,77,156,Negative
+17,User47,Totally disappointed with the service. #fail,#neutral,98,31,Negative
+18,User75,I love this product! #happy,#meh,113,55,Positive
+19,User97,"Had a decent experience, nothing special. #neutral",#fail,301,33,Neutral
+20,User25,"Had a decent experience, nothing special. #neutral",#awesome,177,52,Negative
+21,User97,Amazing event today! #excited,#excited,12,11,Positive
+22,User1,I really like the new update! #awesome,#awesome,404,54,Neutral
+23,User1,Not sure how I feel about this. #confused,#loveit,151,62,Neutral
+24,User87,I really like the new update! #awesome,#loveit,354,129,Negative
+25,User99,Not sure how I feel about this. #confused,#angry,61,95,Positive
+26,User67,"Had a decent experience, nothing special. #neutral",#satisfied,127,24,Neutral
+27,User86,"Average experience, could be better. #meh",#meh,425,106,Negative
+28,User71,Amazing event today! #excited,#neutral,378,167,Neutral
+29,User19,Excellent quality and fast delivery! #satisfied,#fail,16,95,Neutral
+30,User62,Totally disappointed with the service. #fail,#happy,159,13,Negative
+31,User18,Worst customer support ever. #angry,#meh,306,47,Positive
+32,User89,Not sure how I feel about this. #confused,#fail,80,71,Neutral
+33,User19,Excellent quality and fast delivery! #satisfied,#meh,414,13,Neutral
+34,User61,Worst customer support ever. #angry,#excited,97,186,Positive
+35,User90,I love this product! #happy,#meh,226,151,Negative
+36,User36,Amazing event today! #excited,#angry,169,120,Neutral
+37,User36,Totally disappointed with the service. #fail,#happy,500,147,Positive
+38,User98,Worst customer support ever. #angry,#confused,398,131,Negative
+39,User18,Excellent quality and fast delivery! #satisfied,#excited,424,195,Neutral
+40,User52,Not sure how I feel about this. #confused,#confused,396,68,Negative
+41,User72,"Had a decent experience, nothing special. #neutral",#awesome,119,120,Positive
+42,User9,"Average experience, could be better. #meh",#awesome,399,150,Neutral
+43,User30,"Average experience, could be better. #meh",#neutral,329,142,Positive
+44,User1,I love this product! #happy,#loveit,157,37,Neutral
+45,User26,Excellent quality and fast delivery! #satisfied,#meh,239,119,Neutral
+46,User46,Amazing event today! #excited,#neutral,156,46,Positive
+47,User76,Excellent quality and fast delivery! #satisfied,#loveit,328,9,Positive
+48,User65,Totally disappointed with the service. #fail,#fail,402,46,Negative
+49,User75,I really like the new update! #awesome,#excited,417,150,Neutral
+50,User93,"Average experience, could be better. #meh",#awesome,491,142,Neutral
+51,User13,"Had a decent experience, nothing special. #neutral",#satisfied,483,3,Neutral
+52,User68,Worst customer support ever. #angry,#meh,16,178,Negative
+53,User61,This brand never disappoints. #loveit,#loveit,351,47,Negative
+54,User88,This brand never disappoints. #loveit,#loveit,45,36,Negative
+55,User94,"Had a decent experience, nothing special. #neutral",#confused,302,151,Positive
+56,User76,Amazing event today! #excited,#happy,393,152,Positive
+57,User7,Totally disappointed with the service. #fail,#excited,102,48,Negative
+58,User69,Worst customer support ever. #angry,#loveit,386,171,Negative
+59,User16,Excellent quality and fast delivery! #satisfied,#angry,489,29,Neutral
+60,User9,"Average experience, could be better. #meh",#meh,206,94,Negative
+61,User16,Worst customer support ever. #angry,#meh,40,150,Positive
+62,User2,Worst customer support ever. #angry,#fail,141,106,Neutral
+63,User13,Worst customer support ever. #angry,#happy,296,162,Negative
+64,User94,Excellent quality and fast delivery! #satisfied,#meh,148,200,Positive
+65,User46,"Had a decent experience, nothing special. #neutral",#excited,186,129,Negative
+66,User90,"Average experience, could be better. #meh",#neutral,257,177,Negative
+67,User40,Totally disappointed with the service. #fail,#angry,319,46,Neutral
+68,User92,"Average experience, could be better. #meh",#meh,286,150,Neutral
+69,User84,Worst customer support ever. #angry,#loveit,297,165,Negative
+70,User93,This brand never disappoints. #loveit,#angry,151,59,Neutral
+71,User39,Excellent quality and fast delivery! #satisfied,#satisfied,360,67,Negative
+72,User85,Not sure how I feel about this. #confused,#awesome,91,100,Negative
+73,User43,Worst customer support ever. #angry,#excited,307,144,Positive
+74,User94,I love this product! #happy,#excited,34,193,Negative
+75,User97,This brand never disappoints. #loveit,#meh,165,184,Negative
+76,User76,Not sure how I feel about this. #confused,#fail,218,124,Positive
+77,User33,Amazing event today! #excited,#angry,472,132,Positive
+78,User58,I love this product! #happy,#excited,338,134,Positive
+79,User40,Excellent quality and fast delivery! #satisfied,#confused,95,45,Positive
+80,User86,"Had a decent experience, nothing special. #neutral",#excited,111,121,Negative
+81,User66,Totally disappointed with the service. #fail,#loveit,287,191,Positive
+82,User32,Worst customer support ever. #angry,#happy,318,176,Positive
+83,User27,Amazing event today! #excited,#awesome,202,164,Positive
+84,User28,Worst customer support ever. #angry,#angry,243,76,Negative
+85,User7,I really like the new update! #awesome,#confused,457,153,Positive
+86,User74,Not sure how I feel about this. #confused,#neutral,15,22,Neutral
+87,User44,Not sure how I feel about this. #confused,#happy,132,51,Neutral
+88,User20,Totally disappointed with the service. #fail,#angry,261,160,Neutral
+89,User81,Totally disappointed with the service. #fail,#awesome,188,80,Negative
+90,User16,I love this product! #happy,#angry,57,100,Negative
+91,User42,This brand never disappoints. #loveit,#excited,199,180,Neutral
+92,User22,I really like the new update! #awesome,#fail,120,152,Negative
+93,User70,Worst customer support ever. #angry,#fail,267,87,Neutral
+94,User39,I really like the new update! #awesome,#happy,348,38,Negative
+95,User13,I love this product! #happy,#angry,294,41,Neutral
+96,User97,Excellent quality and fast delivery! #satisfied,#confused,269,126,Neutral
+97,User26,Not sure how I feel about this. #confused,#happy,330,91,Negative
+98,User15,I really like the new update! #awesome,#awesome,392,145,Positive
+99,User94,Worst customer support ever. #angry,#happy,369,187,Neutral
+100,User90,Not sure how I feel about this. #confused,#meh,210,146,Neutral
